@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ứng dụng đầu tiên</title>
+</head>
+<body>
+    <h1>Xin chào!</h1>
+    <p>Đây là ứng dụng HTML đầu tiên của tôi.</p>
+    <button onclick="alert('Bạn vừa bấm nút!')">Bấm vào đây</button>
+</body>
+</html>
